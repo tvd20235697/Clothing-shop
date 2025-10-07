@@ -1,0 +1,412 @@
+.promotions-management {
+  padding: 2rem;
+  background: #f8f9fa;
+  min-height: 100vh;
+}
+
+.promo-header {
+  max-width: 1400px;
+  margin: 0 auto 2rem;
+  text-align: center;
+}
+
+.promo-header h1 {
+  font-size: 2.5rem;
+  color: #2c3e50;
+  margin-bottom: 0.5rem;
+}
+
+.promo-header p {
+  color: #7f8c8d;
+  font-size: 1.1rem;
+}
+
+.promo-content {
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.promo-section {
+  background: white;
+  border-radius: 16px;
+  padding: 2rem;
+  margin-bottom: 2rem;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.section-title {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 2rem;
+  justify-content: space-between;
+}
+
+.section-title svg {
+  color: #e74c3c;
+}
+
+.section-title h2 {
+  font-size: 1.75rem;
+  color: #2c3e50;
+  margin: 0;
+  flex: 1;
+}
+
+.btn-add-code {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.75rem 1.5rem;
+  background: linear-gradient(135deg, #27ae60 0%, #229954 100%);
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.btn-add-code:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(39, 174, 96, 0.3);
+}
+
+/* Products Sale Table */
+.products-sale-table {
+  overflow-x: auto;
+}
+
+.products-sale-table table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.products-sale-table th {
+  text-align: left;
+  padding: 1rem;
+  background: #f8f9fa;
+  color: #2c3e50;
+  font-weight: 600;
+  border-bottom: 2px solid #e0e0e0;
+}
+
+.products-sale-table td {
+  padding: 1rem;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.product-cell {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.product-cell img {
+  width: 50px;
+  height: 50px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.price-cell {
+  font-weight: 600;
+  color: #2c3e50;
+}
+
+.sale-price-highlight {
+  color: #e74c3c;
+  font-weight: 700;
+}
+
+.no-sale {
+  color: #bdc3c7;
+}
+
+.discount-percent {
+  color: #e74c3c;
+  font-weight: 700;
+  background: rgba(231, 76, 60, 0.1);
+  padding: 0.35rem 0.75rem;
+  border-radius: 12px;
+}
+
+.action-buttons-promo {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.btn-set-sale,
+.btn-remove-sale {
+  padding: 0.5rem;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.btn-set-sale {
+  background: #3498db;
+  color: white;
+}
+
+.btn-set-sale:hover {
+  background: #2980b9;
+}
+
+.btn-remove-sale {
+  background: #e74c3c;
+  color: white;
+}
+
+.btn-remove-sale:hover {
+  background: #c0392b;
+}
+
+/* Discount Codes Grid */
+.codes-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 1.5rem;
+}
+
+.code-card-admin {
+  background: linear-gradient(135deg, rgba(102, 126, 234, 0.05) 0%, rgba(118, 75, 162, 0.05) 100%);
+  border: 2px solid #e0e0e0;
+  border-radius: 12px;
+  padding: 1.5rem;
+  transition: all 0.3s ease;
+}
+
+.code-card-admin:hover {
+  border-color: #667eea;
+  transform: translateY(-3px);
+  box-shadow: 0 6px 20px rgba(102, 126, 234, 0.15);
+}
+
+.code-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.code-display {
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: #667eea;
+  font-family: 'Courier New', monospace;
+  letter-spacing: 1px;
+}
+
+.code-card-actions {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.code-card-actions button {
+  padding: 0.5rem;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  display: flex;
+  align-items: center;
+}
+
+.code-card-actions button:first-child {
+  background: #3498db;
+  color: white;
+}
+
+.code-card-actions button:first-child:hover {
+  background: #2980b9;
+}
+
+.code-card-actions button:last-child {
+  background: #e74c3c;
+  color: white;
+}
+
+.code-card-actions button:last-child:hover {
+  background: #c0392b;
+}
+
+.code-desc {
+  color: #7f8c8d;
+  margin-bottom: 1rem;
+  line-height: 1.5;
+}
+
+.code-details-admin {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  font-size: 0.9rem;
+  color: #7f8c8d;
+}
+
+.code-details-admin strong {
+  color: #2c3e50;
+}
+
+.user-specific {
+  color: #f39c12;
+  font-weight: 600;
+}
+
+.all-users {
+  color: #27ae60;
+  font-weight: 600;
+}
+
+/* Modal */
+.modal-promo {
+  background: white;
+  border-radius: 16px;
+  padding: 2rem;
+  max-width: 500px;
+  width: 90%;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+}
+
+.modal-promo.large {
+  max-width: 600px;
+}
+
+.modal-promo h3 {
+  font-size: 1.5rem;
+  color: #2c3e50;
+  margin-bottom: 1.5rem;
+}
+
+.modal-product-name {
+  color: #667eea;
+  font-weight: 600;
+  margin-bottom: 1.5rem;
+  font-size: 1.1rem;
+}
+
+.form-group-promo {
+  margin-bottom: 1.25rem;
+}
+
+.form-group-promo label {
+  display: block;
+  margin-bottom: 0.5rem;
+  color: #2c3e50;
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+
+.form-group-promo input,
+.form-group-promo select,
+.form-group-promo textarea {
+  width: 100%;
+  padding: 0.75rem;
+  border: 2px solid #e0e0e0;
+  border-radius: 8px;
+  font-size: 1rem;
+  transition: border-color 0.3s ease;
+}
+
+.form-group-promo input:focus,
+.form-group-promo select:focus,
+.form-group-promo textarea:focus {
+  outline: none;
+  border-color: #667eea;
+}
+
+.form-group-promo input:disabled {
+  background: #f8f9fa;
+  color: #7f8c8d;
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+
+.preview-discount {
+  padding: 0.75rem;
+  background: rgba(231, 76, 60, 0.1);
+  border-radius: 8px;
+  color: #e74c3c;
+  font-weight: 600;
+  text-align: center;
+  margin-bottom: 1rem;
+}
+
+.modal-actions-promo {
+  display: flex;
+  gap: 1rem;
+  margin-top: 2rem;
+}
+
+.btn-cancel,
+.btn-save {
+  flex: 1;
+  padding: 0.85rem;
+  border: none;
+  border-radius: 10px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-size: 1rem;
+}
+
+.btn-cancel {
+  background: #95a5a6;
+  color: white;
+}
+
+.btn-cancel:hover {
+  background: #7f8c8d;
+}
+
+.btn-save {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+}
+
+.btn-save:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(102, 126, 234, 0.4);
+}
+
+@media (max-width: 768px) {
+  .promotions-management {
+    padding: 1rem;
+  }
+
+  .promo-section {
+    padding: 1rem;
+  }
+
+  .section-title {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .products-sale-table {
+    font-size: 0.85rem;
+  }
+
+  .product-cell {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .codes-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .form-row {
+    grid-template-columns: 1fr;
+  }
+}
+
