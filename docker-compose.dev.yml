@@ -1,0 +1,48 @@
+version: '3.8'
+
+services:
+  # MySQL Database (Development)
+  mysql:
+    image: mysql:8.0
+    container_name: clothing-mysql-dev
+    restart: unless-stopped
+    environment:
+      MYSQL_ROOT_PASSWORD: root123
+      MYSQL_DATABASE: fashion_store
+      MYSQL_USER: fashionuser
+      MYSQL_PASSWORD: fashion123
+    ports:
+      - "3307:3306"
+    volumes:
+      - mysql-dev-data:/var/lib/mysql
+      - ./backend/database:/docker-entrypoint-initdb.d
+    networks:
+      - clothing-network
+
+  # Backend with hot reload (optional - for development)
+  # backend:
+  #   build:
+  #     context: ./backend
+  #     dockerfile: Dockerfile.dev
+  #   container_name: clothing-backend-dev
+  #   ports:
+  #     - "8080:8080"
+  #   volumes:
+  #     - ./backend/src:/app/src
+  #   environment:
+  #     SPRING_DATASOURCE_URL: jdbc:mysql://mysql:3306/fashion_store
+  #     SPRING_DATASOURCE_USERNAME: fashionuser
+  #     SPRING_DATASOURCE_PASSWORD: fashion123
+  #   depends_on:
+  #     - mysql
+  #   networks:
+  #     - clothing-network
+
+networks:
+  clothing-network:
+    driver: bridge
+
+volumes:
+  mysql-dev-data:
+    driver: local
+

@@ -1,0 +1,189 @@
+/* Charity Fund Table Section */
+.charity-table-section {
+  background: white;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  border: 2px solid #e74c3c;
+  position: relative;
+  overflow: hidden;
+}
+
+.charity-table-section::before {
+  content: '💝';
+  position: absolute;
+  top: -20px;
+  right: -20px;
+  font-size: 120px;
+  opacity: 0.05;
+  transform: rotate(-15deg);
+}
+
+.charity-table-section .section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.5rem;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.charity-table-section h2 {
+  margin: 0;
+  color: #e74c3c;
+  font-size: 1.5rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.charity-summary {
+  display: flex;
+  gap: 2rem;
+  align-items: center;
+}
+
+.charity-total {
+  font-size: 1rem;
+  color: #2c3e50;
+}
+
+.charity-total strong {
+  color: #e74c3c;
+  font-size: 1.3rem;
+  margin-left: 0.5rem;
+}
+
+.charity-count {
+  padding: 0.5rem 1rem;
+  background: linear-gradient(135deg, #e74c3c 0%, #c0392b 100%);
+  color: white;
+  border-radius: 20px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  box-shadow: 0 4px 10px rgba(231, 76, 60, 0.3);
+}
+
+.charity-table {
+  overflow-x: auto;
+  overflow-y: auto;
+  max-height: 300px;
+  border-radius: 8px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+  position: relative;
+}
+
+.charity-table::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+.charity-table::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  border-radius: 4px;
+}
+
+.charity-table::-webkit-scrollbar-thumb {
+  background: #e74c3c;
+  border-radius: 4px;
+}
+
+.charity-table::-webkit-scrollbar-thumb:hover {
+  background: #c0392b;
+}
+
+.charity-table table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 700px;
+}
+
+.charity-table thead {
+  background: linear-gradient(135deg, #e74c3c 0%, #c0392b 100%);
+  color: white;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.charity-table th {
+  padding: 1rem;
+  text-align: left;
+  font-weight: 600;
+  font-size: 0.9rem;
+  letter-spacing: 0.5px;
+}
+
+.charity-table tbody tr {
+  border-bottom: 1px solid #f0f0f0;
+  transition: all 0.3s ease;
+}
+
+.charity-table tbody tr:hover {
+  background: linear-gradient(135deg, #fff5f5 0%, #ffe6e6 100%);
+  transform: scale(1.01);
+  box-shadow: 0 2px 8px rgba(231, 76, 60, 0.1);
+}
+
+.charity-table tbody tr:last-child {
+  border-bottom: none;
+}
+
+.charity-table td {
+  padding: 1rem;
+  color: #2c3e50;
+  font-size: 0.95rem;
+}
+
+.charity-table td.charity-amount {
+  font-weight: 700;
+  color: #e74c3c;
+  font-size: 1.05rem;
+}
+
+.charity-table td.note-cell {
+  color: #7f8c8d;
+  font-style: italic;
+  font-size: 0.85rem;
+}
+
+/* Animation for charity amount */
+@keyframes charityPulse {
+  0%, 100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.05);
+  }
+}
+
+.charity-table tbody tr:hover td.charity-amount {
+  animation: charityPulse 0.6s ease;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .charity-table-section .section-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .charity-summary {
+    flex-direction: column;
+    gap: 0.5rem;
+    align-items: flex-start;
+  }
+
+  .charity-table {
+    overflow-x: scroll;
+  }
+
+  .charity-table td,
+  .charity-table th {
+    padding: 0.75rem 0.5rem;
+    font-size: 0.85rem;
+  }
+}
+
+
+
