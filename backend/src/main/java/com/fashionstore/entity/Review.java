@@ -31,7 +31,7 @@ public class Review {
     @Column(nullable = false)
     private Integer rating;
     
-    @Column(name = "review_text", columnDefinition = "NVARCHAR(MAX)")
+    @Column(name = "review_text", columnDefinition = "TEXT")
     private String reviewText;
     
     @CreationTimestamp

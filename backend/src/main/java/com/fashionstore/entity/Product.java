@@ -36,7 +36,7 @@ public class Product {
     @Column(length = 500)
     private String image;
     
-    @Column(columnDefinition = "NVARCHAR(MAX)")
+    @Column(columnDefinition = "TEXT")
     private String description;
     
     @Column(nullable = false)

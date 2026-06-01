@@ -38,7 +38,7 @@ public class Order {
     @Column(name = "customer_address", nullable = false, length = 500)
     private String customerAddress;
     
-    @Column(columnDefinition = "NVARCHAR(MAX)")
+    @Column(columnDefinition = "TEXT")
     private String note;
     
     @Column(nullable = false, precision = 10, scale = 2)

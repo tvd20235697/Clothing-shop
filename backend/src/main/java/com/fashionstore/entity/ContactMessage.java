@@ -30,13 +30,13 @@ public class ContactMessage {
     @Column(nullable = false)
     private String subject;
     
-    @Column(nullable = false, columnDefinition = "NVARCHAR(MAX)")
+    @Column(nullable = false, columnDefinition = "TEXT")
     private String message;
     
     @Column(name = "is_read")
     private Boolean isRead = false;
     
-    @Column(columnDefinition = "NVARCHAR(MAX)")
+    @Column(columnDefinition = "TEXT")
     private String reply;
     
     @Column(name = "replied_at")

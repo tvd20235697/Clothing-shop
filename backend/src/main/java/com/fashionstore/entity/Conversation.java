@@ -31,7 +31,7 @@ public class Conversation {
     @Column(name = "user_email", nullable = false)
     private String userEmail;
     
-    @Column(columnDefinition = "NVARCHAR(500)")
+    @Column(columnDefinition = "TEXT")
     private String subject;
     
     @Column(name = "is_read")
@@ -40,7 +40,7 @@ public class Conversation {
     @Column(name = "last_message_at")
     private LocalDateTime lastMessageAt;
     
-    @Column(name = "last_message_preview", columnDefinition = "NVARCHAR(200)")
+    @Column(name = "last_message_preview", columnDefinition = "TEXT")
     private String lastMessagePreview;
     
     @Column(name = "last_sender")
