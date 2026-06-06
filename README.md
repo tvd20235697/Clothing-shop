@@ -13,17 +13,16 @@
 
 1. [Giới thiệu](#giới-thiệu)
 2. [Tính năng](#tính-năng)
-3. [Hình ảnh](#hình-ảnh)
-4. [Cài đặt](#cài-đặt)
-5. [Sử dụng](#sử-dụng)
-6. [Đóng góp](#đóng-góp)
-7. [FAQ & Khắc phục lỗi](#faq--khắc-phục-lỗi)
-8. [Phụ thuộc](#phụ-thuộc)
-9. [Hỗ trợ](#hỗ-trợ)
-10. [Giấy phép](#giấy-phép)
-11. [Lịch sử thay đổi](#lịch-sử-thay-đổi)
-12. [Lỗi đã biết](#lỗi-đã-biết)
-13. [Tham khảo](#tham-khảo)
+3. [Cài đặt](#cài-đặt)
+4. [Sử dụng](#sử-dụng)
+5. [Đóng góp](#đóng-góp)
+6. [FAQ & Khắc phục lỗi](#faq--khắc-phục-lỗi)
+7. [Phụ thuộc](#phụ-thuộc)
+8. [Hỗ trợ](#hỗ-trợ)
+9. [Giấy phép](#giấy-phép)
+10. [Lịch sử thay đổi](#lịch-sử-thay-đổi)
+11. [Lỗi đã biết](#lỗi-đã-biết)
+12. [Tham khảo](#tham-khảo)
 
 ---
 
@@ -117,37 +116,6 @@ FashionStore/
 - Quản lý hệ thống chat với khách hàng
 - Báo cáo quỹ từ thiện theo tháng
 
----
-
-## Hình ảnh
-
-> **Trang chủ (Home)**
->
-> Giao diện trang chủ hiển thị sản phẩm nổi bật, banner khuyến mãi và danh mục sản phẩm.
-
-> **Trang sản phẩm (Products)**
->
-> Danh sách sản phẩm với bộ lọc theo danh mục, khoảng giá và tìm kiếm.
-
-> **Giỏ hàng (Cart)**
->
-> Trang giỏ hàng với danh sách sản phẩm đã chọn, áp dụng mã giảm giá và tính tổng tiền.
-
-> **Dashboard Quản trị (Admin Dashboard)**
->
-> Giao diện quản trị với biểu đồ thống kê doanh thu, đơn hàng và quản lý sản phẩm.
-
-> **Chatbot AI**
->
-> Chatbot tích hợp Google Gemini trả lời tự động các câu hỏi về sản phẩm và dịch vụ.
-
-> **Quỹ từ thiện (Charity Fund)**
->
-> Trang hiển thị tổng quan quỹ từ thiện với biểu đồ đóng góp theo tháng.
-
-*(Thêm ảnh chụp màn hình vào thư mục `/docs/screenshots/` và cập nhật đường dẫn tại đây)*
-
----
 
 ## Cài đặt
 
@@ -504,26 +472,26 @@ Xem file `LICENSE` để biết thêm chi tiết.
 
 ## Lịch sử thay đổi
 
-### v1.0.0 (2026-05-31)
+### v1.0.0 (2025-08-31)
 - Chuyển đổi database từ SQL Server sang PostgreSQL
 - Tái cấu trúc project, xóa file không cần thiết
 - Viết README.md đầy đủ
 - Cập nhật entity files tương thích PostgreSQL (NVARCHAR → TEXT)
 
-### v0.9.0 (2026-05)
+### v0.9.0 (2025-08)
 - Hoàn thành tính năng chatbot AI với Google Gemini
 - Hoàn thành hệ thống quỹ từ thiện (5% mỗi đơn hàng)
 - Thêm trang dashboard quản trị với biểu đồ Chart.js
 
-### v0.8.0 (2026-04)
+### v0.8.0 (2025-07)
 - Tích hợp hệ thống chat real-time giữa khách hàng và admin
 - Thêm tính năng đánh giá sản phẩm
 
-### v0.7.0 (2026-03)
+### v0.7.0 (2025-06)
 - Hoàn thành chức năng đặt hàng với mã giảm giá
 - Thêm lịch sử đơn hàng và theo dõi trạng thái
 
-### v0.5.0 (2026-02)
+### v0.5.0 (2025-05)
 - Khởi tạo project React + Spring Boot
 - Hoàn thành trang chủ, sản phẩm, giỏ hàng
 - Authentication với JWT
